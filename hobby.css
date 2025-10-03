@@ -1,0 +1,97 @@
+body{
+  background-image: url("Salinan\ Wallpaper.jpeg");
+  background-size: 70%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+} 
+.main-header {
+   background-color: rgb(136, 246, 242) ;
+   opacity: 0.5;
+   position: fixed;
+   top: 0;
+   right: 0; 
+   left: 0;
+   height: 48px;  
+}
+.header-info {
+   text-align: left;
+   color: rgb(240, 93, 157);
+   position: absolute;
+   left: 0;
+   padding: 0;
+   margin: 14-x 14px 0 14px;
+}
+.header-info a {
+   padding: 0;
+   text-decoration: none;
+}
+.header-info a:hover {
+   background-color: transparent
+}
+nav {
+  position: absolute;
+  right: 0;
+  display: flex;
+}
+a {
+  text-decoration: none;
+  color: rgb(219, 84, 75);
+  padding: 15px;
+  float: left;
+}
+a:hover {
+  background-color: burlywood;
+}
+h1{
+  color: rgb(251, 83, 111);
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+main {
+  margin-top: 80px;
+  text-align: center;
+}
+
+.hobby-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.hobby-card {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 10px;
+  width: 250px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.hobby-card:hover {
+  transform: translateY(-5px);
+}
+
+.hobby-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.hobby-card h2 {
+  color: rgb(251, 83, 111);
+  margin: 10px 0 5px 0;
+}
+
+.hobby-card p {
+  font-size: 14px;
+  color: #444;
+}

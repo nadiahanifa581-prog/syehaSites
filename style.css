@@ -1,0 +1,108 @@
+body{
+  background-image: url("Salinan\ Wallpaper.jpeg");
+  background-size: 70%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+} 
+h1{
+    color: rgb(251, 83, 111);
+}
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.main-header {
+   background-color: rgb(136, 246, 242) ;
+   opacity: 0.5;
+   position: fixed;
+   top: 0;
+   right: 0; 
+   left: 0;
+   height: 48px;  
+}
+.header-info {
+   text-align: left;
+   color: rgb(240, 93, 157);
+   position: absolute;
+   left: 0;
+   padding: 0;
+   margin: 14-x 14px 0 14px;
+}
+.header-info a {
+   padding: 0;
+   text-decoration: none;
+}
+.header-info a:hover {
+   background-color: transparent
+}
+nav {
+  position: absolute;
+  right: 0;
+  display: flex;
+}
+a {
+  text-decoration: none;
+  color: rgb(219, 84, 75);
+  padding: 15px;
+  float: left;
+}
+a:hover {
+  background-color: burlywood;
+}
+
+/* jumbotron */
+.jumbotron {
+  margin-top: 70px;
+  text-align: center;
+}
+
+.jumbotron h1 {
+  color: black;
+}
+
+.pembuka {
+  color: black;
+}
+
+img.big {
+  width: 30%;
+  border-radius: 15px;	
+  box-shadow: 10px 10px 10px rgb(140, 218, 241);    
+  margin: 20px auto;
+  display: block;
+}
+
+/* about */
+.about {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 40px auto;
+  background-color: blanchedalmond;
+  width: 80%;
+  padding: 20px;
+  border-radius: 10px;
+  gap: 20px;
+}
+
+.about h2 {
+  text-align: left;
+  color: rgb(0, 0, 0);
+}
+
+.about p {
+  text-align: justify;
+  color: black;
+  line-height: 1.6;
+}
+
+.image-about img.about-us {
+  width: 200px;
+  border-radius: 10px;
+  box-shadow: 5px 5px 10px rgb(140, 218, 241);
+}
+
+
